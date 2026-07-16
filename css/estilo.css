@@ -1,0 +1,63 @@
+CSS
+/* --- Estilos Básicos --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    line-height: 1.6; 
+    color: #333; 
+    background-color: #f9f9f9;
+}
+
+/* --- Navegación Fija --- */
+.fixed-nav {
+    background: #fff;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.logo img { height: 200px; }
+nav ul { display: flex; list-style: none; gap: 20px; }
+nav a { text-decoration: none; color: #5c3a21; font-weight: bold; }
+
+/* --- Main y Contenido --- */
+main { max-width: 1000px; margin: 40px auto; padding: 20px; }
+h1 { color: #5c3a21; margin-bottom: 20px; text-align: center; }
+h2 { color: #dd7b7b; margin: 30px 0 15px; }
+
+/* --- Noticias y Tarjetas --- */
+#contenedor-noticias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.tarjeta-noticia {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.tarjeta-noticia img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #dd7b7b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+footer a { color: rgb(6, 4, 118); }.modal {
+    display: none; /* Esto oculta el contenedor y su imagen rota */
+
+}/* Opcional: si quieres que el logo crezca un poco al pasar el mouse */
+.logo img:hover {
+    transform: scale(1.05);
+}

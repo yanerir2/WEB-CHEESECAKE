@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - Cheesecake Mania</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+    <header class="fixed-nav">
+        <div class="logo">
+            <a href="../index.html"><img src="../images/logo.jpg" alt="Logo de Cheesecake Mania"></a>
+        </div>
+        <nav>
+            <ul>
+                <!-- Para volver al index usamos ../ para salir de la carpeta views -->
+                <li><a href="../index.html">Inicio</a></li>
+                <!-- Como ya estamos en views, no hace falta repetir el nombre de la carpeta -->
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="presupuesto.html">Presupuesto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="galeria.html" class="nav-activo">Galería</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Nuestras Creaciones</h1>
+        <section id="galeria-contenedor" class="galeria-grid">
+            <!-- Contenido inyectado por JS -->
+        </section>
+    </main>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Cheesecake Mania - Calle Begoña, 50, 33201 Gijón, Asturias</p>
+            <div class="redes-sociales">
+                <a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">Twitter</a>
+            </div>
+            <p><a href="#">Aviso Legal</a></p>
+        </div>
+    </footer>
+
+
+    <div id="modal" class="modal">
+        <span class="cerrar" role="button" aria-label="Cerrar modal">&times;</span>
+        <img class="modal-contenido" id="imagen-ampliada" src="#" alt="Imagen ampliada de cheesecake">
+    </div>
+    
+
+    <script src="../js/galeria.js"></script>
+</body>
+</html>

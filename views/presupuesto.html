@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto - Cheesecake Mania</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+
+    <header class="fixed-nav">
+        <div class="logo">
+            <a href="../index.html"><img src="../images/logo.jpg" alt="Logo Cheesecake Mania"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="presupuesto.html" class="nav-activo">Presupuesto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Solicitud de Presupuesto</h1>
+        
+        <form id="formPresupuesto" class="form-estilo">
+            <fieldset>
+                <legend>Datos de contacto</legend>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                
+                <label for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" name="apellidos" placeholder="Apellidos" required>
+                
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Teléfono" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="nombre@gmail.com" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tu Cheesecake</legend>
+                <label for="producto">Selecciona producto:</label>
+                <select id="producto" name="producto">
+                    <option value="15">Cheesecake tradicional - 15€</option>
+                    <option value="20">Cheesecake lotus - 20€</option>
+                    <option value="20">Cheesecake chocolate - 20€</option>
+                    <option value="25">Cheesecake maracuya - 25€</option>
+                    <option value="20">Cheesecake oreo - 20€</option>
+                    <option value="20">Cheesecake galleta - 20€</option>
+                    <option value="25">Cheesecake limon-arandanos - 25€</option>
+                </select>
+                
+                <label for="plazo">Días de entrega:</label>
+                <input type="number" id="plazo" name="plazo" placeholder="Días" min="1">
+                
+                <div class="extras">
+                    <p>Extras:</p>
+                    <label><input type="checkbox" class="extra" value="5"> Color Personalizado (+5€)</label>
+                    <label><input type="checkbox" class="extra" value="3"> Tipografía (+3€)</label>
+                </div>
+                
+                <h2 class="total-precio">Presupuesto Final: <span id="total">0</span>€</h2>
+            </fieldset>
+
+            <label class="privacidad">
+                <input type="checkbox" id="privacidad" name="privacidad" required> He leído la política de privacidad.
+            </label>
+            <button type="submit">Enviar Presupuesto</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Cheesecake Mania - Calle Begoña, 50, 33201 Gijón, Asturias</p>
+            <div class="redes-sociales">
+                <a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">Twitter</a>
+            </div>
+            <p><a href="#">Aviso Legal</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/presupuesto.js"></script>
+</body>
+</html>

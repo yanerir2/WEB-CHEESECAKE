@@ -1,0 +1,12 @@
+[
+  {
+    "titulo": "Cheesecake de Lotus",
+    "descripcion": "El favorito de nuestros clientes, ahora con doble de galleta.",
+    "imagen": "images/cheesecake-lotus.jpg"
+  },
+  {
+    "titulo": "Promoción de verano",
+    "descripcion": "Llévate dos por el precio de uno durante toda la semana.",
+    "imagen": "images/promo.jpg"
+  }
+]
